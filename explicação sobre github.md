@@ -1,13 +1,15 @@
 | Termo | Significado |
 |---|---|
-| Repository (Repo) | onde ficam os arquivos do projeto, seja um texto, um script, o que for |
-| Public | Repositório visível para qualquer pessoa |
-| Private | Repositório visível apenas pra pessoas autorizadas |
-| Commit | Registro de alterações nos arquivos, a cada alteração um commit é criado e você pode voltar pra um commit antigo(versão antiga) |
-| Branch | Ramificação do projeto, basicamente um caminho diferente, serve pra você testar coisas sem atrapalhar o projeto principal |
-| Main | Branch principal do projeto, onde as pessoas vão ver e usar |
-| README | Arquivo de apresentação e explicação de algo ou do projeto |
-| Releases | Área onde são disponibilizadas versões do projeto |
-| Issues | Área para relatar problemas do projeto e sugerir correções, tipo uso um script, ele tá com um bug e eu faço uma issue pro desenvolvedor corrigir |
-| Raw | Exibe o conteúdo original de um arquivo, como texto puro no navegador |
-| Settings | Configurações do repositório/projeto |
+| Repository (Repo) | Onde ficam todos os arquivos de um projeto, seja um jogo, um script, um texto, o que for |
+| Public | Repositório que qualquer pessoa pode acessar |
+| Private | Repositório que apenas pessoas autorizadas podem acessar |
+| README | Arquivo usado pra apresentar e explicar o projeto |
+| Commit | Registro das alterações feitas no projeto, permitindo que você volte pra versões antigas |
+| Branch | Uma ramificação do projeto, basicamente um caminho separado onde você pode fazer alterações e testar coisas sem afetar o projeto principal |
+| Main | Branch principal, onde normalmente fica a versão oficial do projeto |
+| Raw | Permite visualizar o conteúdo original de um arquivo como texto puro |
+| Releases | Área onde você pode disponibilizar versões do projeto para outras pessoas |
+| Issues | Área onde as pessoas podem relatar bugs, sugerir melhorias e discutir problemas do projeto |
+| Actions | Ferramenta que permite automatizar tarefas do projeto, como testar códigos e gerar arquivos |
+| Workflow | Conjunto de tarefas que o GitHub Actions executa automaticamente, tipo testar um código sempre que você fizer um commit |
+| Settings | Área onde você pode alterar as configurações do repositório |
